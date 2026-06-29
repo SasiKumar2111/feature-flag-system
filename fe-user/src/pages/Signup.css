@@ -1,0 +1,14 @@
+.signup-page { min-height: 100vh; display: flex; justify-content: center; align-items: center; background: #f0f2f5; }
+.signup-card { background: white; padding: 2rem; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); width: 100%; max-width: 440px; }
+.signup-card h2 { text-align: center; margin-bottom: 4px; }
+.signup-card p { text-align: center; color: #666; margin-bottom: 1.5rem; }
+.signup-card .field { margin-bottom: 1rem; }
+.signup-card .row { display: flex; gap: 12px; }
+.signup-card .row .field { flex: 1; }
+.signup-card label { display: block; font-weight: 600; font-size: 0.85rem; margin-bottom: 4px; }
+.signup-card input, .signup-card select { width: 100%; padding: 8px 12px; border: 1px solid #ddd; border-radius: 4px; font-size: 1rem; box-sizing: border-box; }
+.signup-card .error { background: #ffe6e6; color: #cc0000; padding: 8px; border-radius: 4px; margin-bottom: 1rem; font-size: 0.85rem; }
+.signup-card button[type="submit"] { width: 100%; padding: 10px; background: #27ae60; color: white; border: none; border-radius: 4px; font-size: 1rem; font-weight: 600; cursor: pointer; }
+.signup-card button[type="submit"]:disabled { opacity: 0.6; cursor: not-allowed; }
+.signup-card .links { text-align: center; margin-top: 1rem; }
+.signup-card .links a { color: #3498db; text-decoration: none; font-size: 0.85rem; }
